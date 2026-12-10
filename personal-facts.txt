@@ -1,0 +1,150 @@
+Jaswan is a curious software developer and AI enthusiast who enjoys building local LLM applications.
+Jaswan currently works with Python and Jupyter Notebooks to experiment with Retrieval-Augmented Generation (RAG).
+Jaswan’s primary operating system for development is Windows 10.
+Jaswan prefers using Visual Studio Code as his main code editor and notebook environment.
+Jaswan uses Ollama to run open-source language and embedding models locally on his machine.
+Jaswan’s favorite local chat model for balanced quality and speed is mistral:7b.
+Jaswan also keeps gemma2:2b installed locally for lightweight, fast text generation tasks.
+Jaswan uses the bge-base-en-v1.5 embedding model to convert text chunks into vector representations.
+Jaswan enjoys learning how vector similarity search works from scratch without heavy frameworks.
+Jaswan believes understanding cosine similarity by hand is the best way to learn the math behind RAG.
+Jaswan’s favorite programming language for data science and AI prototyping is Python.
+Jaswan started learning programming by writing small automation scripts to organize files.
+Jaswan enjoys breaking down complex machine learning concepts into simple, runnable examples.
+Jaswan keeps his training experiments organized in a dedicated Tech_training workspace folder.
+Jaswan’s favorite part of building chatbots is seeing them answer questions accurately from custom documents.
+Jaswan drinks black coffee every morning before starting his coding sessions.
+Jaswan prefers dark mode themes across his IDE, terminal, and web browser.
+Jaswan usually listens to instrumental lo-fi music while writing and debugging code.
+Jaswan’s favorite time to focus on deep technical learning is late morning between 10 AM and 1 PM.
+Jaswan takes short 10-minute walks in the afternoon to clear his mind after debugging tough issues.
+Jaswan enjoys reading technical blogs about local AI inference, quantization, and GGUF models.
+Jaswan is interested in how small 1B to 7B parameter models can run efficiently on consumer hardware.
+Jaswan’s favorite data structure in Python for quick prototyping is the list of tuples.
+Jaswan always checks UTF-8 file encoding when reading text datasets on Windows.
+Jaswan likes keeping his datasets in plain text files with one fact per line for easy chunking.
+Jaswan’s first RAG experiment used a dataset of 150 cat facts to test retrieval accuracy.
+Jaswan’s second RAG experiment used a 150-line dataset of tiger facts to compare retrieval behavior.
+Jaswan’s third RAG experiment focuses on personal facts so he can test personalized question answering.
+Jaswan enjoys testing edge-case queries to see whether an LLM sticks to retrieved context or hallucinates.
+Jaswan prefers streaming responses from LLMs so the output appears word by word in real time.
+Jaswan’s favorite sport to watch on weekends is cricket.
+Jaswan enjoys playing badminton in the evening with friends to stay active.
+Jaswan’s favorite indoor game is chess, which he plays online during short breaks.
+Jaswan’s favorite chess opening as White is the Italian Game.
+Jaswan’s favorite board game for family gatherings is Carrom.
+Jaswan enjoys cooking simple, spicy homemade meals on Sundays.
+Jaswan’s favorite comfort food is hot masala dosa with coconut chutney.
+Jaswan also loves biryani, especially when shared with close friends.
+Jaswan’s favorite snack while coding late at night is roasted peanuts.
+Jaswan prefers masala chai over coffee during rainy evenings.
+Jaswan’s favorite season of the year is the monsoon because of the cool breeze and rain.
+Jaswan enjoys early morning jogs in the park when the weather is cool.
+Jaswan’s favorite color is deep navy blue.
+Jaswan’s favorite number is 7.
+Jaswan’s favorite animal is the tiger because of its strength, agility, and solitary focus.
+Jaswan’s favorite domestic pet is the cat because of its calm and independent personality.
+Jaswan enjoys photography as a hobby, especially capturing landscapes and street scenes.
+Jaswan prefers natural lighting over artificial flash when taking outdoor photos.
+Jaswan’s favorite movie genre is science fiction, especially stories about space and artificial intelligence.
+Jaswan’s favorite sci-fi film is Interstellar because of its soundtrack and emotional depth.
+Jaswan enjoys watching documentaries about wildlife, nature, and engineering marvels.
+Jaswan’s favorite book genre is non-fiction focused on technology, habits, and problem-solving.
+Jaswan keeps a digital notebook of interesting coding tips and terminal commands he learns each week.
+Jaswan believes consistent daily practice is more effective than long, irregular study marathons.
+Jaswan’s favorite way to learn a new library is by building a minimal working prototype first.
+Jaswan prefers clean, readable code over overly clever one-liners.
+Jaswan always tests his local API servers from the terminal before connecting scripts to them.
+Jaswan uses `ollama list` and `ollama ps` to check which models are downloaded and currently loaded in memory.
+Jaswan understands that GGUF is a binary file format optimized for fast local model loading and inference.
+Jaswan enjoys comparing how different prompt instructions affect the tone and accuracy of LLM answers.
+Jaswan prefers system prompts that instruct the assistant to say "I don't know" when context is missing.
+Jaswan’s goal for this year is to build a complete local document Q&A assistant that works offline.
+Jaswan plans to explore persistent vector databases like ChromaDB or FAISS after mastering in-memory search.
+Jaswan is interested in learning how FastAPI can expose his local Python RAG pipeline as a web API.
+Jaswan wants to eventually build a simple chat UI for his local RAG assistant using Streamlit or React.
+Jaswan values privacy and likes that local Ollama models keep all personal data on his own computer.
+Jaswan backs up his important project folders regularly so he never loses experiment notebooks.
+Jaswan enjoys helping teammates troubleshoot Python environment and path issues.
+Jaswan learned that relative file paths in Jupyter notebooks depend on the notebook's working directory.
+Jaswan prefers using `encoding="utf-8"` explicitly whenever opening text files in Python.
+Jaswan’s favorite keyboard shortcut in VS Code is Ctrl+P for quickly jumping between files.
+Jaswan uses `Shift+Enter` to run individual cells quickly in Jupyter notebooks.
+Jaswan keeps his terminal clean and prefers concise command outputs.
+Jaswan enjoys traveling to hill stations and quiet forest reserves during vacations.
+Jaswan’s dream travel destination is visiting a national park in India to see a wild Bengal tiger.
+Jaswan also hopes to visit Japan one day to experience both its traditional temples and modern tech culture.
+Jaswan prefers window seats when traveling by train or airplane so he can watch the scenery.
+Jaswan enjoys stargazing on clear nights away from city lights.
+Jaswan is a morning person who feels most productive before noon.
+Jaswan tries to get at least 7 hours of sleep every night to stay sharp for coding.
+Jaswan’s favorite way to unwind after a busy week is watching a good movie with family.
+Jaswan enjoys learning new shortcuts and productivity workflows in his developer tools.
+Jaswan’s favorite mathematical concept in machine learning is dot product similarity.
+Jaswan knows that normalizing vectors turns dot product into cosine similarity.
+Jaswan prefers Python 3.11 for his current local AI and notebook experiments.
+Jaswan installed the `ollama` Python package via pip to connect his scripts to the local Ollama server.
+Jaswan knows that the local Ollama server listens on port 11434 by default.
+Jaswan enjoys experimenting with top-k retrieval values like `top_k=3` and `top_k=5` to see how context size affects answers.
+Jaswan noticed that retrieving too few chunks can miss key facts, while retrieving too many can add noise.
+Jaswan likes printing the top retrieved chunks before generating the final LLM response to verify retrieval quality.
+Jaswan’s favorite debugging technique is adding clear print statements at each stage of a data pipeline.
+Jaswan believes that good data preparation is half the battle in any AI project.
+Jaswan enjoys organizing his code into small, single-purpose helper functions like `retriever` and `cosine_similarity`.
+Jaswan prefers keeping model names in variables at the top of a script so they are easy to swap later.
+Jaswan’s favorite type of weather for coding indoors is a cool, overcast afternoon.
+Jaswan enjoys solving algorithmic puzzles occasionally to keep his problem-solving skills sharp.
+Jaswan’s favorite fruit is mango, especially during the summer season.
+Jaswan enjoys fresh lime soda with mint on hot afternoons.
+Jaswan’s favorite dessert is warm gulab jamun.
+Jaswan prefers savory snacks over overly sweet desserts most of the time.
+Jaswan enjoys listening to podcasts about software engineering and startup stories during commutes.
+Jaswan’s favorite way to take notes is writing short bullet points rather than long paragraphs.
+Jaswan believes teaching or explaining a concept to someone else is the fastest way to master it.
+Jaswan enjoys collaborating with AI coding assistants to speed up repetitive boilerplate tasks.
+Jaswan always reviews generated code carefully to make sure he understands every line.
+Jaswan’s favorite command-line tool for checking running processes and models is `ollama ps`.
+Jaswan keeps a separate `exp.ipynb` notebook for reference and a `Practice.ipynb` notebook for hands-on practice.
+Jaswan also keeps `main.py` and `practice.py` scripts so he can run his RAG pipelines directly from the terminal.
+Jaswan’s favorite aspect of Python is its readability and rich ecosystem of AI libraries.
+Jaswan plans to learn more about chunk overlapping and sentence-window retrieval for larger PDF documents.
+Jaswan is curious about how hybrid search combines keyword matching (BM25) with semantic vector search.
+Jaswan wants to experiment with re-ranking retrieved chunks to improve answer precision.
+Jaswan’s favorite weekend activity is spending time outdoors in nature or catching up with friends.
+Jaswan enjoys sketching simple architecture diagrams on paper before writing a new application.
+Jaswan’s favorite type of music besides lo-fi is acoustic guitar instrumentals.
+Jaswan prefers minimalist desk setups with only a laptop, an external mouse, and a cup of coffee.
+Jaswan’s favorite stationery item is a smooth black gel pen for jotting down quick ideas.
+Jaswan keeps a small potted plant near his desk to make his workspace feel refreshing.
+Jaswan’s favorite quote about learning is that every expert was once a beginner who kept practicing.
+Jaswan enjoys tracking his learning milestones week by week.
+Jaswan’s favorite part of Python’s `ollama.chat` API is the `stream=True` option for responsive CLI output.
+Jaswan knows that passing retrieved context inside the `messages` list is essential for grounded RAG answers.
+Jaswan tests his RAG system with both factual questions and trick questions to verify it doesn't make things up.
+Jaswan’s favorite topic in computer science is information retrieval and natural language processing.
+Jaswan enjoys exploring how embeddings capture semantic meaning even when exact keywords don't match.
+Jaswan noticed that words like "pet" and "cat" have high embedding similarity even without shared letters.
+Jaswan’s favorite way to benchmark two models like `gemma2:2b` and `mistral:7b` is asking them the exact same RAG prompt.
+Jaswan found that `mistral:7b` gives more detailed and nuanced answers, while `gemma2:2b` responds faster.
+Jaswan prefers storing reusable scripts in `.py` files once an experiment works well in a `.ipynb` notebook.
+Jaswan’s favorite way to handle missing files in Python is checking the working directory and relative paths first.
+Jaswan enjoys learning about prompt engineering techniques like few-shot examples and strict context grounding.
+Jaswan plans to build a personal knowledge base assistant that can answer questions about his own notes and projects.
+Jaswan’s favorite thing about open-source AI is being able to inspect, customize, and run models without API fees.
+Jaswan enjoys sharing his tech learnings with peers who are also getting started with AI.
+Jaswan’s favorite evening routine includes shutting down work by 8 PM and relaxing with music or a book.
+Jaswan enjoys cycling on quiet roads early on Sunday mornings.
+Jaswan’s favorite way to stay organized is breaking big goals into 3 to 5 small, actionable steps.
+Jaswan prefers simple, dependency-free Python implementations when learning fundamentals.
+Jaswan’s favorite feature of Jupyter Notebooks is seeing cell outputs right below the code.
+Jaswan enjoys naming his test queries clearly so he can easily compare outputs across different datasets.
+Jaswan’s favorite browser shortcut is Ctrl+Shift+T to reopen an accidentally closed tab.
+Jaswan always keeps his Python packages updated inside his active environment when starting a new module.
+Jaswan’s favorite approach to debugging `FileNotFoundError` is printing the current working directory with `os.getcwd()`.
+Jaswan enjoys experimenting with different `top_k` values to balance answer completeness and speed.
+Jaswan’s favorite way to celebrate finishing a tough project is going out for dinner with friends.
+Jaswan is excited to explore multimodal AI models that can understand both images and text locally.
+Jaswan hopes to contribute to an open-source Python or AI tool once he gains more experience.
+Jaswan’s favorite reminder to himself is to stay patient, stay curious, and keep building one step at a time.
+Jaswan’s personal-facts dataset was created to test his end-to-end local RAG pipeline in both `Practice.ipynb` and `practice.py`.
+Jaswan uses this 150-line personal knowledge base to verify that his Ollama chatbot answers questions about him accurately.
